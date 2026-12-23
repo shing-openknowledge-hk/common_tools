@@ -194,7 +194,7 @@
 				if(o.hash)
 				{
 					var info = this.extract(this.safeDecodeURIComponent(o.hash.substr(1)));
-					youtubeTitle.value = info.title;
+					youtubeTitle.value = document.title = info.title;
 					youtubeURL.value = info.url;
 				}
 			}
